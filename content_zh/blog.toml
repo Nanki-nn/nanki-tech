@@ -6,6 +6,16 @@ more_href = "/blog"
 home_limit = 2
 
 [[items]]
+title = "Agent 沙箱：如何安全地执行 AI 生成的代码？"
+subtitle = "AI Agent Engineering"
+date = "2026-12-16"
+content = "以分析 CSV 文件为例，对比容器、虚拟机与 MicroVM 的隔离边界，介绍 Agent 沙箱如何分配资源、执行代码、交付结果并回收环境。"
+tags = ["AI Agent", "Sandbox", "MicroVM", "Firecracker"]
+slug = "agent-sandbox"
+source = "blog/agent-sandbox.md"
+link = "/blog/agent-sandbox"
+
+[[items]]
 title = "从 DeerFlow 探究 Agent 工程的架构与设计"
 subtitle = "AI Agent Engineering"
 date = "2026-08-23"

@@ -1,5 +1,5 @@
 /**
- * 静态资源（图片、PDF 等）统一由阿里云 OSS 提供。
+ * 图片、PDF 等由阿里云 OSS 提供，/diagrams/ 下的矢量图随站点发布。
  *
  * 内容与代码里只保存相对 key（例如 `/blog-assets/tool-calling/1.png`），
  * 渲染时拼成 OSS 公网地址，换域名/换桶只需要改环境变量，不用动内容。
@@ -32,7 +32,7 @@ const ABSOLUTE_URL_PATTERN = /^(?:[a-z][a-z0-9+.-]*:)?\/\//i;
 /**
  * 把内容里写的相对 key 解析成最终可访问的地址。
  *
- * - 已经是绝对地址（http/https/协议相对/data URI/页内锚点）时原样返回
+ * - 本站示意图、绝对地址、data URI 和页内锚点原样返回
  * - `/foo.png` 与 `foo.png` 都会解析成 `${OSS_ASSET_ORIGIN}/foo.png`
  * - 空值原样返回，避免渲染出无意义的地址
  */
@@ -46,7 +46,12 @@ export function assetUrl(key: string | undefined | null): string {
     return '';
   }
 
-  if (ABSOLUTE_URL_PATTERN.test(trimmed) || trimmed.startsWith('data:') || trimmed.startsWith('#')) {
+  if (
+    trimmed.startsWith('/diagrams/') ||
+    ABSOLUTE_URL_PATTERN.test(trimmed) ||
+    trimmed.startsWith('data:') ||
+    trimmed.startsWith('#')
+  ) {
     return trimmed;
   }
 

@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 696" width="1200" height="696" fill="none" stroke="#182e47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title desc">
+  <title id="title">Firecracker &#x4E0E; MicroVM &#x67B6;&#x6784;</title>
+  <desc id="desc">&#x540C;&#x4E00;&#x53F0;&#x7269;&#x7406;&#x670D;&#x52A1;&#x5668;&#x4E0A;&#xFF0C;&#x4E24;&#x4E2A; Firecracker &#x8FDB;&#x7A0B;&#x5206;&#x522B;&#x901A;&#x8FC7;&#x5BBF;&#x4E3B;&#x673A;&#x5185;&#x6838;&#x7684; KVM &#x8FD0;&#x884C;&#x4E00;&#x53F0; MicroVM&#xFF0C;&#x6BCF;&#x53F0;&#x8FD0;&#x884C;&#x72EC;&#x7ACB;&#x7684;&#x5BA2;&#x6237;&#x673A;&#x5185;&#x6838;&#x548C; Agent &#x4EFB;&#x52A1;&#x3002;</desc>
+  <style>text{font-family:'Arial','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;text-anchor:middle;fill:#182e47;stroke:none}</style>
+  <defs>
+    <g id="memory">
+      <path d="M-103 -21H103V-7a7 7 0 0 0 0 14V21H12V16H6V21H-103V7a7 7 0 0 0 0 -14Z" fill="#fffdf5"/>
+      <rect x="-89" y="-14" width="15" height="20" rx="2" fill="#d58362"/>
+      <rect x="-67" y="-14" width="15" height="20" rx="2" fill="#d58362"/>
+      <rect x="-45" y="-14" width="15" height="20" rx="2" fill="#d58362"/>
+      <rect x="-23" y="-14" width="15" height="20" rx="2" fill="#d58362"/>
+      <rect x="8" y="-14" width="15" height="20" rx="2" fill="#d58362"/>
+      <rect x="30" y="-14" width="15" height="20" rx="2" fill="#d58362"/>
+      <rect x="52" y="-14" width="15" height="20" rx="2" fill="#d58362"/>
+      <rect x="74" y="-14" width="15" height="20" rx="2" fill="#d58362"/>
+      <path d="M-94 13v7M-88 13v7M-82 13v7M-76 13v7M-70 13v7M-64 13v7M-58 13v7M-52 13v7M-46 13v7M-40 13v7M-34 13v7M-28 13v7M-22 13v7M-16 13v7M-10 13v7M-4 13v7M2 13v7M8 13v7M14 13v7M20 13v7M26 13v7M32 13v7M38 13v7M44 13v7M50 13v7M56 13v7M62 13v7M68 13v7M74 13v7M80 13v7M86 13v7M92 13v7" stroke-width="2"/>
+    </g>
+    <g id="traces">
+      <path d="M-107 -54H-128L-158 -84V-111M-107 -38H-135L-175 -78V-98M-107 -22H-144L-193 -71M-107 -6H-151L-177 -32H-196" stroke="#bd7456" stroke-width="3"/>
+      <g stroke="#bd7456">
+        <use href="#solder" transform="translate(-158 -111)"/>
+        <use href="#solder" transform="translate(-175 -98)"/>
+        <use href="#solder" transform="translate(-193 -71)"/>
+        <use href="#solder" transform="translate(-196 -32)"/>
+      </g>
+      <path d="M-107 10H-166l-33 33V134l-32 32h-60M-107 26H-153l-33 33V146l-32 32h-60M-107 42H-140l-33 33V158l-32 32h-60M-107 58H-127l-33 33V170l-32 32h-60M-107 74H-114l-33 33V182l-32 32h-60" stroke="#bd7456" stroke-width="3"/>
+    </g>
+    <g id="solder">
+      <circle cx="0" cy="0" r="4.5" fill="#fbf7ee"/>
+    </g>
+    <g id="app">
+      <rect x="-32" y="-23" width="64" height="46" rx="5" fill="#fffdf5"/>
+      <path d="M-32 -12h64v-6q0 -5 -5 -5H-27q-5 0 -5 5Z" fill="#d58362"/>
+      <path d="M-20 -18h1m6 0h1m6 0h1M-17 -3l8 7l-8 7M-2 11h13"/>
+    </g>
+    <g id="guest">
+      <g transform="translate(0 0)">
+        <g stroke-width="2.4">
+          <use href="#pin" transform="translate(-88 -43)"/>
+          <use href="#pin" transform="translate(-72 -43)"/>
+          <use href="#pin" transform="translate(-56 -43)"/>
+          <use href="#pin" transform="translate(-40 -43)"/>
+          <use href="#pin" transform="translate(-24 -43)"/>
+          <use href="#pin" transform="translate(-8 -43)"/>
+          <use href="#pin" transform="translate(8 -43)"/>
+          <use href="#pin" transform="translate(24 -43)"/>
+          <use href="#pin" transform="translate(40 -43)"/>
+          <use href="#pin" transform="translate(56 -43)"/>
+          <use href="#pin" transform="translate(72 -43)"/>
+          <use href="#pin" transform="translate(88 -43)"/>
+          <g transform="rotate(180)">
+            <use href="#pin" transform="translate(-88 -43)"/>
+            <use href="#pin" transform="translate(-72 -43)"/>
+            <use href="#pin" transform="translate(-56 -43)"/>
+            <use href="#pin" transform="translate(-40 -43)"/>
+            <use href="#pin" transform="translate(-24 -43)"/>
+            <use href="#pin" transform="translate(-8 -43)"/>
+            <use href="#pin" transform="translate(8 -43)"/>
+            <use href="#pin" transform="translate(24 -43)"/>
+            <use href="#pin" transform="translate(40 -43)"/>
+            <use href="#pin" transform="translate(56 -43)"/>
+            <use href="#pin" transform="translate(72 -43)"/>
+            <use href="#pin" transform="translate(88 -43)"/>
+          </g>
+          <g transform="rotate(90)">
+            <use href="#pin" transform="translate(-16 -110)"/>
+            <use href="#pin" transform="translate(0 -110)"/>
+            <use href="#pin" transform="translate(16 -110)"/>
+          </g>
+          <g transform="rotate(-90)">
+            <use href="#pin" transform="translate(-16 -110)"/>
+            <use href="#pin" transform="translate(0 -110)"/>
+            <use href="#pin" transform="translate(16 -110)"/>
+          </g>
+        </g>
+        <rect x="-110" y="-43" width="220" height="86" rx="12" fill="#416a71"/>
+        <rect x="-101" y="-34" width="202" height="68" rx="8" fill="#9ebfba"/>
+        <circle cx="-90" cy="-23" r="3.5" fill="#416a71"/>
+        <text x="0" y="10" font-size="26" font-weight="700">Guest Kernel</text>
+      </g>
+    </g>
+    <g id="pin">
+      <rect x="-3.5" y="-13" width="7" height="15" rx="3" fill="#fffdf5"/>
+    </g>
+    <g id="cpu">
+      <rect x="-18" y="-18" width="36" height="36" rx="3" fill="#d58362"/>
+      <path d="M-13 -24v6M-13 18v6M-24 -13h6M18 -13h6M-4 -24v6M-4 18v6M-24 -4h6M18 -4h6M5 -24v6M5 18v6M-24 5h6M18 5h6M14 -24v6M14 18v6M-24 14h6M18 14h6"/>
+    </g>
+    <g id="bolt">
+      <circle cx="0" cy="0" r="4" fill="#fffdf5"/>
+      <path d="M-2 2L2 -2" stroke-width="1.5"/>
+    </g>
+    <g id="heat">
+      <path d="M-44 0L-3 -23L43 -2V10L1 34L-44 13Z" fill="#9ebfba"/>
+      <path d="M-44 0L1 22L43 -2M1 22V34"/>
+      <path d="M-40 7v6M6 23v6M-35 9.5v6M11 20.1v6M-30 12v6M16 17.2v6M-25 14.5v6M21 14.3v6M-20 17v6M26 11.4v6M-15 19.5v6M31 8.5v6M-10 22v6M36 5.600000000000001v6M-5 24.5v6M41 2.6999999999999993v6" stroke-width="1.7"/>
+      <g transform="translate(-38 -2)">
+        <path d="M0 2V-13L39 -35V-21L3 1V4Z" fill="#9ebfba"/>
+      </g>
+      <g transform="translate(-30.5 1.6)">
+        <path d="M0 2V-13L39 -35V-21L3 1V4Z" fill="#9ebfba"/>
+      </g>
+      <g transform="translate(-23 5.2)">
+        <path d="M0 2V-13L39 -35V-21L3 1V4Z" fill="#9ebfba"/>
+      </g>
+      <g transform="translate(-15.5 8.8)">
+        <path d="M0 2V-13L39 -35V-21L3 1V4Z" fill="#9ebfba"/>
+      </g>
+      <g transform="translate(-8 12.4)">
+        <path d="M0 2V-13L39 -35V-21L3 1V4Z" fill="#9ebfba"/>
+      </g>
+      <g transform="translate(-0.5 16)">
+        <path d="M0 2V-13L39 -35V-21L3 1V4Z" fill="#9ebfba"/>
+      </g>
+    </g>
+    <g id="controls">
+      <rect x="-151" y="-48" width="302" height="96" rx="10" fill="#fbf7ee" stroke="#bd7456"/>
+      <use href="#fan" transform="translate(-93 0)"/>
+      <use href="#port" transform="translate(91 0)"/>
+      <use href="#leds" transform="translate(0 15)"/>
+      <use href="#vents" transform="translate(0 -15)"/>
+      <use href="#bolt" transform="translate(-140 -37)"/>
+      <use href="#bolt" transform="translate(140 37)"/>
+    </g>
+    <g id="fan">
+      <rect x="-38" y="-38" width="76" height="76" rx="6" fill="#fffdf5"/>
+      <circle cx="0" cy="0" r="32" fill="#fbf7ee"/>
+      <path d="M-5 -7Q-14 -26 3 -27Q16 -26 21 -14Q4 -19 5 -5Z" fill="#d58362" transform="rotate(0)"/>
+      <path d="M-5 -7Q-14 -26 3 -27Q16 -26 21 -14Q4 -19 5 -5Z" fill="#d58362" transform="rotate(72)"/>
+      <path d="M-5 -7Q-14 -26 3 -27Q16 -26 21 -14Q4 -19 5 -5Z" fill="#d58362" transform="rotate(144)"/>
+      <path d="M-5 -7Q-14 -26 3 -27Q16 -26 21 -14Q4 -19 5 -5Z" fill="#d58362" transform="rotate(216)"/>
+      <path d="M-5 -7Q-14 -26 3 -27Q16 -26 21 -14Q4 -19 5 -5Z" fill="#d58362" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="8" fill="#fffdf5"/>
+      <circle cx="-31" cy="-31" r="1.5" fill="#182e47"/>
+      <circle cx="31" cy="-31" r="1.5" fill="#182e47"/>
+      <circle cx="-31" cy="31" r="1.5" fill="#182e47"/>
+      <circle cx="31" cy="31" r="1.5" fill="#182e47"/>
+    </g>
+    <g id="port">
+      <rect x="-18" y="-22" width="36" height="44" rx="3" fill="#fffdf5"/>
+      <path d="M-12 -16H11V16H-12V9H-15V-9H-12Z" fill="#d58362"/>
+      <path d="M4 -10h7M4 -5h7M4 0h7M4 5h7M4 10h7" stroke-width="2"/>
+    </g>
+    <g id="leds">
+      <circle cx="-17" cy="0" r="5" fill="#d58362"/>
+      <circle cx="0" cy="0" r="5" fill="#d58362"/>
+      <circle cx="17" cy="0" r="5" fill="#fbf7ee"/>
+    </g>
+    <g id="vents">
+      <path d="M-21 -8v16M-14 -8v16M-7 -8v16M0 -8v16M7 -8v16M14 -8v16M21 -8v16" stroke-width="3.4"/>
+    </g>
+  </defs>
+  <rect width="1200" height="696" fill="#fbf7ee" stroke="none"/>
+  <text x="600" y="48" font-size="32" font-weight="700">&#x7269;&#x7406;&#x670D;&#x52A1;&#x5668;</text>
+  <path d="M600 70V121"/>
+  <circle cx="600" cy="70" r="5" fill="#182e47"/>
+  <rect x="32" y="96" width="1136" height="495" rx="14" fill="none" stroke="#182e47" stroke-width="2.7" stroke-dasharray="8 8"/>
+  <path d="M544 157V194l0 0V231M560 157V194l0 0V231M576 157V194l0 0V231M592 157V194l0 0V231M608 157V194l0 0V231M624 157V194l0 0V231M640 157V194l0 0V231M656 157V194l0 0V231" stroke="#bd7456" stroke-width="3"/>
+  <use href="#memory" transform="translate(579 113) scale(1.18)"/>
+  <use href="#memory" transform="translate(596 132) scale(1.18)"/>
+  <use href="#memory" transform="translate(613 151) scale(1.18)"/>
+  <use href="#traces" transform="translate(600 323)"/>
+  <use href="#traces" transform="translate(600 323) scale(-1 1)"/>
+  <path d="M560 425V452l0 0V479M576 425V452l0 0V479M592 425V452l0 0V479M608 425V452l0 0V479M624 425V452l0 0V479M640 425V452l0 0V479" stroke="#bd7456" stroke-width="3"/>
+  <g transform="translate(213 0)">
+    <rect x="-147" y="133" width="294" height="277" rx="14" fill="none" stroke="#bc9854" stroke-width="2.7" stroke-dasharray="8 7"/>
+    <rect x="-104" y="111" width="208" height="44" rx="6" fill="#fbf7ee" stroke="none"/>
+    <text x="0" y="144" font-size="30" font-weight="750">MicroVM A</text>
+    <use href="#app" transform="translate(-86 218) scale(1.12)"/>
+    <text x="42" y="227" font-size="24" font-weight="650">Agent &#x4EFB;&#x52A1; A</text>
+    <path d="M-102 241V248.5l6 6V278M-86 241V256.5l6 6V278M-70 241V264.5l6 6V278" stroke="#bd7456" stroke-width="3"/>
+    <path d="M-48 365V411.5l0 0V458M-32 365V411.5l0 0V458M-16 365V411.5l0 0V458M0 365V411.5l0 0V458M16 365V411.5l0 0V458M32 365V411.5l0 0V458M48 365V411.5l0 0V458" stroke="#bd7456" stroke-width="3"/>
+    <use href="#guest" transform="translate(0 319)"/>
+    <rect x="-147" y="452" width="294" height="99" rx="10" fill="#fffdf5" stroke="#bd7456"/>
+    <use href="#cpu" transform="translate(-99 502)"/>
+    <text x="33" y="495" font-size="28" font-weight="700">Firecracker</text>
+    <text x="33" y="527" font-size="21" font-weight="550">VMM &#x8FDB;&#x7A0B; A</text>
+    <use href="#bolt" transform="translate(-135 464)"/>
+    <use href="#bolt" transform="translate(135 539)"/>
+  </g>
+  <g transform="translate(987 0)">
+    <rect x="-147" y="133" width="294" height="277" rx="14" fill="none" stroke="#bc9854" stroke-width="2.7" stroke-dasharray="8 7"/>
+    <rect x="-104" y="111" width="208" height="44" rx="6" fill="#fbf7ee" stroke="none"/>
+    <text x="0" y="144" font-size="30" font-weight="750">MicroVM B</text>
+    <use href="#app" transform="translate(-86 218) scale(1.12)"/>
+    <text x="42" y="227" font-size="24" font-weight="650">Agent &#x4EFB;&#x52A1; B</text>
+    <path d="M-102 241V248.5l6 6V278M-86 241V256.5l6 6V278M-70 241V264.5l6 6V278" stroke="#bd7456" stroke-width="3"/>
+    <path d="M-48 365V411.5l0 0V458M-32 365V411.5l0 0V458M-16 365V411.5l0 0V458M0 365V411.5l0 0V458M16 365V411.5l0 0V458M32 365V411.5l0 0V458M48 365V411.5l0 0V458" stroke="#bd7456" stroke-width="3"/>
+    <use href="#guest" transform="translate(0 319)"/>
+    <rect x="-147" y="452" width="294" height="99" rx="10" fill="#fffdf5" stroke="#bd7456"/>
+    <use href="#cpu" transform="translate(-99 502)"/>
+    <text x="33" y="495" font-size="28" font-weight="700">Firecracker</text>
+    <text x="33" y="527" font-size="21" font-weight="550">VMM &#x8FDB;&#x7A0B; B</text>
+    <use href="#bolt" transform="translate(-135 464)"/>
+    <use href="#bolt" transform="translate(135 539)"/>
+  </g>
+  <g transform="translate(600 323)">
+    <g stroke-width="2.4">
+      <use href="#pin" transform="translate(-88 -102)"/>
+      <use href="#pin" transform="translate(-72 -102)"/>
+      <use href="#pin" transform="translate(-56 -102)"/>
+      <use href="#pin" transform="translate(-40 -102)"/>
+      <use href="#pin" transform="translate(-24 -102)"/>
+      <use href="#pin" transform="translate(-8 -102)"/>
+      <use href="#pin" transform="translate(8 -102)"/>
+      <use href="#pin" transform="translate(24 -102)"/>
+      <use href="#pin" transform="translate(40 -102)"/>
+      <use href="#pin" transform="translate(56 -102)"/>
+      <use href="#pin" transform="translate(72 -102)"/>
+      <use href="#pin" transform="translate(88 -102)"/>
+      <g transform="rotate(180)">
+        <use href="#pin" transform="translate(-88 -102)"/>
+        <use href="#pin" transform="translate(-72 -102)"/>
+        <use href="#pin" transform="translate(-56 -102)"/>
+        <use href="#pin" transform="translate(-40 -102)"/>
+        <use href="#pin" transform="translate(-24 -102)"/>
+        <use href="#pin" transform="translate(-8 -102)"/>
+        <use href="#pin" transform="translate(8 -102)"/>
+        <use href="#pin" transform="translate(24 -102)"/>
+        <use href="#pin" transform="translate(40 -102)"/>
+        <use href="#pin" transform="translate(56 -102)"/>
+        <use href="#pin" transform="translate(72 -102)"/>
+        <use href="#pin" transform="translate(88 -102)"/>
+      </g>
+      <g transform="rotate(90)">
+        <use href="#pin" transform="translate(-80 -113)"/>
+        <use href="#pin" transform="translate(-64 -113)"/>
+        <use href="#pin" transform="translate(-48 -113)"/>
+        <use href="#pin" transform="translate(-32 -113)"/>
+        <use href="#pin" transform="translate(-16 -113)"/>
+        <use href="#pin" transform="translate(0 -113)"/>
+        <use href="#pin" transform="translate(16 -113)"/>
+        <use href="#pin" transform="translate(32 -113)"/>
+        <use href="#pin" transform="translate(48 -113)"/>
+        <use href="#pin" transform="translate(64 -113)"/>
+        <use href="#pin" transform="translate(80 -113)"/>
+      </g>
+      <g transform="rotate(-90)">
+        <use href="#pin" transform="translate(-80 -113)"/>
+        <use href="#pin" transform="translate(-64 -113)"/>
+        <use href="#pin" transform="translate(-48 -113)"/>
+        <use href="#pin" transform="translate(-32 -113)"/>
+        <use href="#pin" transform="translate(-16 -113)"/>
+        <use href="#pin" transform="translate(0 -113)"/>
+        <use href="#pin" transform="translate(16 -113)"/>
+        <use href="#pin" transform="translate(32 -113)"/>
+        <use href="#pin" transform="translate(48 -113)"/>
+        <use href="#pin" transform="translate(64 -113)"/>
+        <use href="#pin" transform="translate(80 -113)"/>
+      </g>
+    </g>
+    <rect x="-113" y="-102" width="226" height="204" rx="12" fill="#416a71"/>
+    <rect x="-104" y="-93" width="208" height="186" rx="8" fill="#9ebfba"/>
+    <circle cx="-93" cy="-82" r="3.5" fill="#416a71"/>
+    <use href="#heat" transform="translate(0 -35) scale(1.23)"/>
+    <text x="0" y="43" font-size="43" font-weight="800">KVM</text>
+    <text x="0" y="76" font-size="22" font-weight="550">&#x786C;&#x4EF6;&#x865A;&#x62DF;&#x5316;</text>
+  </g>
+  <use href="#controls" transform="translate(600 503) scale(.84 .96)"/>
+  <path d="M600 591V623"/>
+  <circle cx="600" cy="623" r="4.5" fill="#182e47"/>
+  <text x="600" y="664" font-size="32" font-weight="700">&#x5BBF;&#x4E3B;&#x673A; Linux &#x5185;&#x6838;</text>
+</svg>
